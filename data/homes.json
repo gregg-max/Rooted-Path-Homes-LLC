@@ -46,11 +46,59 @@
         "total": "721.27"
       }
     ],
-    "description": "This is a single-family house at 426 North Street in Murphysboro, in Jackson County. It was built in 1916. It has 1 bedroom, 1 full bath, and 534 square feet, on a lot of about 0.23 acre. The siding is vinyl, and water and sewer are public. Photos are not posted yet.\n\nSeller financing is available. The price and the monthly choices below come from our Home Purchase Summary. They are here so you can read them before you call. They are not a contract. Asking about the home does not reserve it, and it does not mean you are approved.",
+    "description": "This is a single-family house at 426 North Street in Murphysboro, in Jackson County. It was built in 1916. It has 1 bedroom, 1 full bath, and 534 square feet, on a lot of about 0.23 acre. The siding is vinyl, and water and sewer are public.\n\nSeller financing is available. The price and the monthly choices below come from our Home Purchase Summary. They are here so you can read them before you call. They are not a contract. Asking about the home does not reserve it, and it does not mean you are approved.",
     "photos": [
       {
-        "src": "/images/photo-coming-soon.svg",
-        "alt": "Illustration that says photos are coming soon. Real photos of 426 North St in Murphysboro have not been added yet."
+        "src": "/images/homes/426-north-st-01.jpg",
+        "alt": "Living room at 426 North St with a ceiling fan, cream walls and carpet"
+      },
+      {
+        "src": "/images/homes/426-north-st-02.jpg",
+        "alt": "Kitchen at 426 North St with wood cabinets, an electric range and a purple rug"
+      },
+      {
+        "src": "/images/homes/426-north-st-03.jpg",
+        "alt": "Carpeted room at 426 North St with brown curtains and a ceiling light"
+      },
+      {
+        "src": "/images/homes/426-north-st-04.jpg",
+        "alt": "Living room at 426 North St with a roll-top desk beside a wood-trimmed doorway"
+      },
+      {
+        "src": "/images/homes/426-north-st-05.jpg",
+        "alt": "Laundry room at 426 North St with a washer and dryer and wood-paneled walls"
+      },
+      {
+        "src": "/images/homes/426-north-st-06.jpg",
+        "alt": "Interior wall and doorway at 426 North St"
+      },
+      {
+        "src": "/images/homes/426-north-st-07.jpg",
+        "alt": "White storage cabinet doors at 426 North St"
+      },
+      {
+        "src": "/images/homes/426-north-st-08.jpg",
+        "alt": "Front of the house at 426 North St from the street, with a red bush by the porch"
+      },
+      {
+        "src": "/images/homes/426-north-st-09.jpg",
+        "alt": "Covered front porch at 426 North St with metal handrails and a red bush"
+      },
+      {
+        "src": "/images/homes/426-north-st-10.jpg",
+        "alt": "Window with a scalloped awning at 426 North St, next to a red bush"
+      },
+      {
+        "src": "/images/homes/426-north-st-11.jpg",
+        "alt": "Side and back of the house at 426 North St with a small awning over the back door"
+      },
+      {
+        "src": "/images/homes/426-north-st-12.jpg",
+        "alt": "Sliding glass door to the back patio at 426 North St"
+      },
+      {
+        "src": "/images/homes/426-north-st-13.jpg",
+        "alt": "Back yard at 426 North St with trees and shrubs"
       }
     ]
   }

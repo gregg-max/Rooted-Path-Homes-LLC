@@ -10,7 +10,7 @@ The GitHub repository is public. Do not put passwords, form keys, or private pap
 
 The menu is: Find a Home, How It Works, Helpful Guides, Fixer-Uppers, Sell Us Your House, Our Story, Let's Talk, and a copper **Book a Tour** button. The phone number in the header can be tapped on a phone.
 
-There is one home to start: 426 North St, Murphysboro, IL 62966. The purchase terms are filled in from the Home Purchase Summary. The house facts (1 bedroom, 1 full bath, 534 square feet, built in 1916, and the lot) are filled in too. Photos still show a "photos coming soon" picture until you add your own. Do not paste photos from another company's listing.
+There is one home to start: 426 North St, Murphysboro, IL 62966. The purchase terms are filled in from the Home Purchase Summary. The house facts (1 bedroom, 1 full bath, 534 square feet, built in 1916, and the lot) are filled in too. Photos of this house are posted. If a home does not have pictures yet, the page shows a "photos coming soon" picture until you add your own. Do not paste photos from another company's listing.
 
 ## Add or edit a home
 
