@@ -285,8 +285,8 @@ a:hover {
 }
 
 .brand img {
-  width: 58px;
-  height: auto;
+  height: 56px;
+  width: auto;
 }
 
 .brand-text {
@@ -393,7 +393,7 @@ a:hover {
 }
 
 .hero-logo {
-  width: min(420px, 92%);
+  width: min(280px, 70%);
   height: auto;
   margin: 0 0 1.1rem;
 }
@@ -975,11 +975,12 @@ a:hover {
 }
 
 .footer-logo {
-  width: min(280px, 100%);
+  display: block;
+  width: min(320px, 100%);
   height: auto;
   background: var(--cream);
   border-radius: 18px;
-  padding: 0.6rem 0.7rem 0.2rem;
+  padding: 0.7rem 0.85rem;
 }
 
 .site-footer h2 {
@@ -1208,7 +1209,8 @@ a:hover {
   }
 
   .brand img {
-    width: 68px;
+    height: 64px;
+    width: auto;
   }
 
   .brand-name {

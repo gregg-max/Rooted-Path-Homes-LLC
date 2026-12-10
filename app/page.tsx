@@ -35,8 +35,8 @@ export default function HomePage() {
             className="hero-logo"
             src="/logo-primary.png"
             alt={`${siteConfig.company}. ${siteConfig.tagline}`}
-            width={1400}
-            height={968}
+            width={571}
+            height={914}
             fetchPriority="high"
           />
           <div>

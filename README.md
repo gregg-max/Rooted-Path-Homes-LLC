@@ -158,10 +158,14 @@ To make a production build the same way Vercel does, run `npm run build`, then `
 
 ## The logos
 
-- `public/logo-primary.png` is the full logo, with the tagline Where Life Takes Root.
-- `public/logo-square.png` is the square version that was provided.
-- `public/logo-mark.png` is the tree and house, used in the header and as the small icon so the words are not cut off at tiny sizes.
-- `public/og.png` is the picture text messages and Facebook use when someone shares a link. It uses the full logo.
+The logo is a green house with roots and leaves. The words say Rooted Path Homes LLC, and the line under them is Where Life Takes Root.
+
+- `public/logo-primary.png` is the tall logo. It is the picture at the top of the home page.
+- `public/logo-horizontal.png` is the wide logo. It is the picture in the footer.
+- `public/logo-square.png` is the square version.
+- `public/logo-mark.png` is the house by itself, with no words. The header shows it beside the name.
+- `public/og.png` is the picture text messages and Facebook use when someone shares a link.
+- `app/icon.png`, `app/apple-icon.png`, and `app/favicon.ico` are the small pictures a browser tab and a phone home screen use.
 
 ## A few promises the site does not make
 
