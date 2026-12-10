@@ -421,12 +421,17 @@ a:hover {
   overflow: hidden;
 }
 
+.card-photo {
+  background: var(--sage);
+  display: flex;
+  align-items: center;
+}
+
 .card-photo img,
-.gallery img {
+.gallery > img {
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+  height: auto;
   background: var(--sage);
 }
 
@@ -771,18 +776,20 @@ a:hover {
 
 .thumbs {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.5rem;
   padding: 0.7rem;
-  overflow: auto;
 }
 
 .thumbs button {
+  flex: 0 0 auto;
   width: 84px;
   padding: 0;
   border-radius: 10px;
   border: 2px solid transparent;
   background: transparent;
   cursor: pointer;
+  overflow: hidden;
 }
 
 .thumbs button[aria-current="true"] {
