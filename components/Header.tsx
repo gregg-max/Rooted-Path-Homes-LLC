@@ -61,7 +61,7 @@ export function Header() {
       </a>
       <div className="wrap header-inner">
         <Link href="/" className="brand">
-          <img src="/logo-mark.png" alt="" width={800} height={476} />
+          <img src="/logo-mark.png" alt="" width={132} height={160} />
           <span className="brand-text">
             <span className="brand-name">Rooted Path</span>
             <span className="brand-sub">Homes LLC</span>

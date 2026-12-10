@@ -9,10 +9,10 @@ export function Footer() {
         <div>
           <img
             className="footer-logo"
-            src="/logo-primary.png"
+            src="/logo-horizontal.png"
             alt={`${siteConfig.company}. ${siteConfig.tagline}`}
-            width={1400}
-            height={968}
+            width={1016}
+            height={310}
           />
           <p>
             {siteConfig.company} is {siteConfig.owners}&apos;s company. We buy modest single-family
